@@ -1,0 +1,4 @@
+Hibernate cần phải có @Id vì nó là nhãn để báo đây là khoá chính như là khoá chính trong database
+
+Để tên bảng trong db và tên trong java khác tên nhau thì có thể thêm thuộc tính name vào anotation table(name = "")
+để setup được tên trong java

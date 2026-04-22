@@ -1,0 +1,13 @@
+package re.java_application_session13_bai02;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class JavaApplicationSession13Bai02Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(JavaApplicationSession13Bai02Application.class, args);
+    }
+
+}
